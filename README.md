@@ -42,10 +42,10 @@
          alt="langchain" width="120" style="vertical-align:middle; margin-left:6px;"/>
   </a>
   <a href="https://www.langchain.com/langgraph" target="_blank" rel="noreferrer">
-   <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/langgraph-color.png"
-        alt="langgraph"
-        width="120"
-        style="vertical-align:middle; margin-left:6px;"/>
+    <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/langgraph-color.png"
+         alt="langgraph"
+         height="40"
+         style="vertical-align:middle; margin-left:6px;"/>
   </a>
   <a href="https://www.ultralytics.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/ultralytics/assets/main/logo/Ultralytics_Logotype_Original.svg" 
