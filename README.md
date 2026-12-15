@@ -39,7 +39,7 @@
   </a>
   <a href="https://www.langchain.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/langchain-ai/.github/main/profile/logo-dark.svg#gh-light-mode-only" 
-         alt="langchain" width="120" style="vertical-align:middle; margin-left:6px;"/>
+         alt="langchain" width="100" style="vertical-align:middle; margin-left:6px;"/>
   </a>
   <a href="https://www.langchain.com/langgraph" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/langgraph-color.png"
@@ -49,14 +49,14 @@
   </a>
   <a href="https://www.ultralytics.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/ultralytics/assets/main/logo/Ultralytics_Logotype_Original.svg" 
-         alt="YOLO" width="120" style="vertical-align:middle; margin-left:6px;"/>
+         alt="YOLO" width="100" style="vertical-align:middle; margin-left:6px;"/>
   </a>
    <a href="https://docs.unsloth.ai/" target="_blank" rel="noreferrer">
     <img src="https://github.com/unslothai/unsloth/blob/main/images/unsloth%20new%20logo.png" 
-         alt="Unsloth" width="120"/>
+         alt="Unsloth" width="100"/>
   </a>
   <a href="https://gstreamer.freedesktop.org/" target="_blank" rel="noreferrer">
-    <img src="https://gstreamer.freedesktop.org/artwork/gstreamer-logo.svg" alt="gstreamer" width="120" style="vertical-align:middle; margin-left:6px;"/>
+    <img src="https://gstreamer.freedesktop.org/artwork/gstreamer-logo.svg" alt="gstreamer" width="100" style="vertical-align:middle; margin-left:6px;"/>
   </a>
 </p>
 
