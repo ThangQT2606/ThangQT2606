@@ -55,9 +55,6 @@
     <img src="https://github.com/unslothai/unsloth/blob/main/images/unsloth%20new%20logo.png" 
          alt="Unsloth" width="120"/>
   </a>
-  <a href="https://developer.nvidia.com/deepstream-sdk" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/nvidia/nvidia-icon.svg" alt="deepstream" width="40" height="40"/>
-  </a>
   <a href="https://gstreamer.freedesktop.org/" target="_blank" rel="noreferrer">
     <img src="https://gstreamer.freedesktop.org/artwork/gstreamer-logo.svg" alt="gstreamer" width="120" style="vertical-align:middle; margin-left:6px;"/>
   </a>
